@@ -393,3 +393,6 @@ footer .wrap {
   .subbox { padding: 10px; }
   .thesis-degree { display: block; margin-left: 0; }
 }
+
+/* A card spanning all columns of a .grid (e.g. the last of an odd number of cards) */
+.grid .card.wide { grid-column: 1 / -1; }
