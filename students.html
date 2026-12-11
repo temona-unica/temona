@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Resources • Theory and Modeling of Nanomaterials</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="page-inner">
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="people.html">People</a>
+    <a href="research.html">Research</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="students.html">Student Resources</a>
+    <a href="public-engagement.html">Public Engagement</a>
+    <!-- <a href="publications.html">Publications</a> -->
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Student Resources</h1>
+    <p class="small"><a href="https://web.unica.it/unica/it/dip_fisica.page">Department of Physics</a> • <a href="https://web.unica.it/unica/it/homepage.page">University of Cagliari</a> • Cagliari, Italy</p>
+  </section>
+
+  <div class="card" id="tutorials">
+    <h2>Tutorials</h2>
+    <p>Hands-on tutorials on the atomistic simulation of thermal transport in crystalline silicon. Each tutorial comes with a PDF handout, the input files and the analysis scripts, and runs on a workstation in minutes. Suggested order: MD, AEMD, BTE with kALDo, BTE with ALAMODE. All material is in the <a href="https://github.com/temona-unica/tutorials" target="_blank" rel="noopener">temona-unica/tutorials</a> repository on GitHub.</p>
+    <div class="subgrid">
+      <div class="subbox">
+        <h3>Molecular dynamics basics</h3>
+        <p>First steps with LAMMPS on crystalline silicon: choice of the timestep, the NVE, NVT and NPT ensembles, equilibration, the radial distribution function and Maxwell–Boltzmann velocity statistics.</p>
+        <p class="small"><strong>Codes:</strong> LAMMPS, Python</p>
+        <p class="small"><a href="https://github.com/temona-unica/tutorials/blob/main/MD/MD_tutorial.pdf" target="_blank" rel="noopener">Handout (PDF)</a> <span class="sep">•</span> <a href="https://github.com/temona-unica/tutorials/tree/main/MD" target="_blank" rel="noopener">Input files and scripts</a></p>
+      </div>
+      <div class="subbox">
+        <h3>Thermal conductivity from approach-to-equilibrium MD</h3>
+        <p>Lattice thermal conductivity of silicon from the relaxation of an imposed temperature step, with the fit of the transient to the analytical solution of the heat equation.</p>
+        <p class="small"><strong>Codes:</strong> LAMMPS, Python</p>
+        <p class="small"><a href="https://github.com/temona-unica/tutorials/blob/main/AEMD/AEMD_tutorial.pdf" target="_blank" rel="noopener">Handout (PDF)</a> <span class="sep">•</span> <a href="https://github.com/temona-unica/tutorials/tree/main/AEMD" target="_blank" rel="noopener">Input files and scripts</a></p>
+      </div>
+      <div class="subbox">
+        <h3>Phonons and thermal conductivity from the Boltzmann transport equation (kALDo)</h3>
+        <p>Second- and third-order force constants from LAMMPS, then phonon dispersion, lifetimes and thermal conductivity of silicon with kALDo, in the relaxation-time approximation and with the self-consistent solution.</p>
+        <p class="small"><strong>Codes:</strong> LAMMPS (PHONON package), kALDo</p>
+        <p class="small"><a href="https://github.com/temona-unica/tutorials/blob/main/BTE/BTE_kaldo_tutorial.pdf" target="_blank" rel="noopener">Handout (PDF)</a> <span class="sep">•</span> <a href="https://github.com/temona-unica/tutorials/tree/main/BTE" target="_blank" rel="noopener">Input files and scripts</a></p>
+      </div>
+      <div class="subbox">
+        <h3>The same BTE calculation with ALAMODE</h3>
+        <p>The calculation of the previous tutorial repeated with ALAMODE on the same system and with the same settings, followed by a mode-by-mode comparison of the two codes.</p>
+        <p class="small"><strong>Codes:</strong> LAMMPS, ALAMODE</p>
+        <p class="small"><a href="https://github.com/temona-unica/tutorials/blob/main/BTE_ALAMODE/BTE_ALAMODE_tutorial.pdf" target="_blank" rel="noopener">Handout (PDF)</a> <span class="sep">•</span> <a href="https://github.com/temona-unica/tutorials/tree/main/BTE_ALAMODE" target="_blank" rel="noopener">Input files and scripts</a></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y"></span> TEMONA</div>
+</footer>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
